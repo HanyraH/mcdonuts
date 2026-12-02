@@ -1,0 +1,1409 @@
+[
+  {
+    "id": "item-1",
+    "name": "МакМаффин с яйцом",
+    "category": "Популярное",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202602_0046_EggMcMuffin_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-2",
+    "name": "Завтрак-буррито с котлетой",
+    "category": "Популярное",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202004_0334_SausageBurrito_Alt_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-3",
+    "name": "МакКафе Айс Кофе",
+    "category": "Популярное",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1212_MediumIcedCoffee_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-4",
+    "name": "Биг Мак",
+    "category": "Популярное",
+    "price": 249,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0005-999_BigMac_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-5",
+    "name": "4 шт. Чикен Макнаггетс",
+    "category": "Популярное",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202006_0483_4McNuggets_Stacked_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-6",
+    "name": "Снэк-ролл Ранч",
+    "category": "Популярное",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25254_RanchSnackWrap_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-7",
+    "name": "Роял Чизбургер",
+    "category": "Популярное",
+    "price": 269,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202201_0007-005_QuarterPounderwithCheese_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-8",
+    "name": "МакКриспи",
+    "category": "Популярное",
+    "price": 229,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202012_0383_CrispyChickenSandwich_PotatoBun_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-9",
+    "name": "Биг Мак Комбо",
+    "category": "Комбо-наборы",
+    "price": 399,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202409_8936_EVM_M_BigMac_Coke_Glassv26_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-10",
+    "name": "Роял Чизбургер Комбо",
+    "category": "Комбо-наборы",
+    "price": 419,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202403_8941_EVM_M_QuarterPounderCheese_Coke_Glassv26_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-11",
+    "name": "Bacon Роял Чизбургер Комбо",
+    "category": "Комбо-наборы",
+    "price": 449,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202201_9675_EVM_M_QuarterPounderBaconCheese_Coke_Glass_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-12",
+    "name": "Роял Чизбургер Делюкс Комбо",
+    "category": "Комбо-наборы",
+    "price": 439,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202503_4283_EVM_M_QuarterPounderCheeseDeluxe_Coke_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-13",
+    "name": "Double Роял Чизбургер Комбо",
+    "category": "Комбо-наборы",
+    "price": 489,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202403_8939_EVM_M_DoubleQuarterPounderCheese_Coke_Glassv26_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-14",
+    "name": "Чизбургер Комбо",
+    "category": "Комбо-наборы",
+    "price": 329,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202403_8950_EVM_M_2Cheeseburger_Coke_Glassv26_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-15",
+    "name": "10 шт. Чикен Макнаггетс Комбо",
+    "category": "Комбо-наборы",
+    "price": 389,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202403_8946_EVM_M_10McNuggets_Coke_Glassv26_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-16",
+    "name": "МакКриспи Комбо",
+    "category": "Комбо-наборы",
+    "price": 379,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/Header_EVM_M_CrispyChickenSandwich_PotatoBun_832x472:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-17",
+    "name": "Spicy МакКриспи Комбо",
+    "category": "Комбо-наборы",
+    "price": 389,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202212_0114_EVM_M_SpicyCrispyChickenSandwich_PotatoBun_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-18",
+    "name": "Делюкс МакКриспи Комбо",
+    "category": "Комбо-наборы",
+    "price": 409,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202212_0369_EVM_M_DeluxeCrispyChickenSandwich_PotatoBun_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-19",
+    "name": "Spicy Делюкс МакКриспи Комбо",
+    "category": "Комбо-наборы",
+    "price": 419,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202503_0099_EVM_M_DeluxeSpicyCrispyChickenSandwich_PotatoBun_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-20",
+    "name": "МакКриспи Strips Комбо",
+    "category": "Комбо-наборы",
+    "price": 399,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25158_EVM_M_3PcsMcCrispyStrips_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-21",
+    "name": "Снэк-ролл Ранч Комбо",
+    "category": "Комбо-наборы",
+    "price": 349,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25269_EVM_M_2RanchSnackWrap_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-22",
+    "name": "Острый Снэк-ролл Комбо",
+    "category": "Комбо-наборы",
+    "price": 349,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25271_EVM_M_2SpicySnackWrap_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-23",
+    "name": "Ranch & Острый Снэк-ролл Комбо",
+    "category": "Комбо-наборы",
+    "price": 359,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25273_EVM_M_2SpicyRanchSnackWrap_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-24",
+    "name": "Филе-О-Фиш Комбо",
+    "category": "Комбо-наборы",
+    "price": 369,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202307_8944_EVM_M_Filet-O-Fish_Sprite_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-25",
+    "name": "МакМаффин с котлетой и яйцом Комбо",
+    "category": "Комбо-наборы",
+    "price": 319,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_3655_EVM_HB_SausageEggMcMuffin_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-26",
+    "name": "МакМаффин с яйцом Комбо",
+    "category": "Комбо-наборы",
+    "price": 319,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_0252_EVM_HB_EggMcMuffin_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-27",
+    "name": "Бисквит с беконом, яйцом и сыром Комбо",
+    "category": "Комбо-наборы",
+    "price": 329,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_0250_EVM_HB_BaconEggCheeseBiscuit_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-28",
+    "name": "Бисквит с котлетой и яйцом Комбо",
+    "category": "Комбо-наборы",
+    "price": 319,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_0251_EVM_HB_SausageEggBiscuit_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-29",
+    "name": "МакГридлс с котлетой, яйцом и сыром Комбо",
+    "category": "Комбо-наборы",
+    "price": 339,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_9842_EVM_HB_SausageEggCheeseMcGriddle_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-30",
+    "name": "МакГридлс с беконом, яйцом и сыром Комбо",
+    "category": "Комбо-наборы",
+    "price": 339,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_9840_EVM_HB_BaconEggCheeseMcGriddle_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-31",
+    "name": "Завтрак-буррито с котлетой Комбо",
+    "category": "Комбо-наборы",
+    "price": 299,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_5093_EVM_HB_2SausageBurrito_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-32",
+    "name": "Бейгл с беконом, яйцом и сыром Комбо",
+    "category": "Комбо-наборы",
+    "price": 349,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_1840_EVM_HB_BaconEggCheeseBagel_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-33",
+    "name": "Бейгл со стейком, яйцом и сыром Комбо",
+    "category": "Комбо-наборы",
+    "price": 369,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_5923_EVM_HB_SteakEggCheeseBagel_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-34",
+    "name": "Бисквит с котлетой",
+    "category": "Выгодно",
+    "price": 129,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0062_SausageBiscuit_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-35",
+    "name": "МакМаффин с котлетой",
+    "category": "Выгодно",
+    "price": 139,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_0078_SausageMcMuffin_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-36",
+    "name": "Завтрак-буррито с котлетой",
+    "category": "Выгодно",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202004_0334_SausageBurrito_Alt_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-37",
+    "name": "Хашбраун",
+    "category": "Выгодно",
+    "price": 99,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202211_0035_HashBrowns_Upright_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-38",
+    "name": "МакКафе Классический кофе",
+    "category": "Выгодно",
+    "price": 119,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_0321_MediumCoffee_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-39",
+    "name": "МакДабл",
+    "category": "Выгодно",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0592-999_McDouble_Alt_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-40",
+    "name": "МакЧикен",
+    "category": "Выгодно",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_4314-999_McChicken_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-41",
+    "name": "4 шт. Чикен Макнаггетс",
+    "category": "Выгодно",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202006_0483_4McNuggets_Stacked_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-42",
+    "name": "Маленький Картофель Фри",
+    "category": "Выгодно",
+    "price": 109,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202408_6050_SmallFrenchFries_Standing_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-43",
+    "name": "Средний Кока-Кола",
+    "category": "Выгодно",
+    "price": 115,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202402_0521_MediumCoke_ContourGlassv1_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-44",
+    "name": "Бисквит с котлетой Комбо Deal",
+    "category": "Выгодно",
+    "price": 249,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_25712_SausageBiscuitMealDeal_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-45",
+    "name": "МакМаффин с котлетой Комбо Deal",
+    "category": "Выгодно",
+    "price": 249,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_25711_SausageMcMuffinMealDeal_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-46",
+    "name": "МакЧикен Комбо по выгодной цене",
+    "category": "Выгодно",
+    "price": 279,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_14463_5dollar_McChicken_Bundle_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-47",
+    "name": "МакДабл Комбо по выгодной цене",
+    "category": "Выгодно",
+    "price": 279,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_25137_5dollar_McDouble_MealDeal_1564x1564-2:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-48",
+    "name": "Бисквит с беконом, яйцом и сыром",
+    "category": "Завтраки",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_0085_BaconEggCheeseBiscuit_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-49",
+    "name": "МакМаффин с яйцом",
+    "category": "Завтраки",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202602_0046_EggMcMuffin_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-50",
+    "name": "МакМаффин с котлетой",
+    "category": "Завтраки",
+    "price": 139,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_0078_SausageMcMuffin_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-51",
+    "name": "МакМаффин с котлетой и яйцом",
+    "category": "Завтраки",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0083_SausageEggMcMuffin_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-52",
+    "name": "Бисквит с котлетой",
+    "category": "Завтраки",
+    "price": 129,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0062_SausageBiscuit_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-53",
+    "name": "Бисквит с котлетой и яйцом",
+    "category": "Завтраки",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0092_SausageEggBiscuit_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-54",
+    "name": "МакГридлс с беконом, яйцом и сыром",
+    "category": "Завтраки",
+    "price": 199,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201908_9839_BEC_McGriddle_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-55",
+    "name": "МакГридлс с котлетой",
+    "category": "Завтраки",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201911_6110_SausageMcGriddle_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-56",
+    "name": "МакГридлс с котлетой, яйцом и сыром",
+    "category": "Завтраки",
+    "price": 199,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_9841_SausageEggCheeseMcGriddle_1564x1564-2:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-57",
+    "name": "Бейгл с беконом, яйцом и сыром",
+    "category": "Завтраки",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202103_1603_BaconEggCheeseBagel_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-58",
+    "name": "Бейгл с котлетой, яйцом и сыром",
+    "category": "Завтраки",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202403_1604_SausageEggCheeseBagel_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-59",
+    "name": "Бейгл со стейком, яйцом и сыром",
+    "category": "Завтраки",
+    "price": 249,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202103_5918_SteakEggCheeseBagel_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-60",
+    "name": "Бейгл классический",
+    "category": "Завтраки",
+    "price": 119,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_5428_PlainBagel_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-61",
+    "name": "Бейгл с яйцом и сыром",
+    "category": "Завтраки",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202410_4210_EggCheeseBagel_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-62",
+    "name": "Бисквит с яйцом и сыром",
+    "category": "Завтраки",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202602_0161_EggCheeseBiscuit_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-63",
+    "name": "Большой завтрак",
+    "category": "Завтраки",
+    "price": 259,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_0107_BigBreakfast._1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-64",
+    "name": "Большой завтрак с панкейками",
+    "category": "Завтраки",
+    "price": 299,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202208_3590_BigBreakfast_HotCakes_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-65",
+    "name": "Панкейки",
+    "category": "Завтраки",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_0031_3HotCakes_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-66",
+    "name": "Панкейки с котлетой",
+    "category": "Завтраки",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202405_0032_3HotCakes_Sausage_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-67",
+    "name": "Завтрак-буррито с котлетой",
+    "category": "Завтраки",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202004_0334_SausageBurrito_Alt_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-68",
+    "name": "Хашбраун",
+    "category": "Завтраки",
+    "price": 99,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202211_0035_HashBrowns_Upright_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-69",
+    "name": "Овсяная каша с фруктами",
+    "category": "Завтраки",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202002_1500_Oatmeal_Fruit_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-70",
+    "name": "МакМаффин с яйцом Комбо",
+    "category": "Завтраки",
+    "price": 319,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_0252_EVM_HB_EggMcMuffin_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-71",
+    "name": "МакМаффин с котлетой и яйцом Комбо",
+    "category": "Завтраки",
+    "price": 319,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_3655_EVM_HB_SausageEggMcMuffin_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-72",
+    "name": "Бисквит с котлетой и яйцом Комбо",
+    "category": "Завтраки",
+    "price": 319,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_0251_EVM_HB_SausageEggBiscuit_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-73",
+    "name": "Бисквит с беконом, яйцом и сыром Комбо",
+    "category": "Завтраки",
+    "price": 329,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_0250_EVM_HB_BaconEggCheeseBiscuit_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-74",
+    "name": "МакГридлс с беконом, яйцом и сыром Комбо",
+    "category": "Завтраки",
+    "price": 339,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_9840_EVM_HB_BaconEggCheeseMcGriddle_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-75",
+    "name": "МакГридлс с котлетой, яйцом и сыром Комбо",
+    "category": "Завтраки",
+    "price": 339,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_9842_EVM_HB_SausageEggCheeseMcGriddle_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-76",
+    "name": "МакГридлс с котлетой Комбо",
+    "category": "Завтраки",
+    "price": 299,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_6116_EVM_HB_SausageMcGriddle_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-77",
+    "name": "Завтрак-буррито с котлетой Комбо",
+    "category": "Завтраки",
+    "price": 299,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_5093_EVM_HB_2SausageBurrito_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-78",
+    "name": "Бейгл со стейком, яйцом и сыром Комбо",
+    "category": "Завтраки",
+    "price": 369,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_5923_EVM_HB_SteakEggCheeseBagel_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-79",
+    "name": "Бейгл с беконом, яйцом и сыром Комбо",
+    "category": "Завтраки",
+    "price": 349,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202603_1840_EVM_HB_BaconEggCheeseBagel_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-80",
+    "name": "Биг Мак",
+    "category": "Бургеры",
+    "price": 249,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0005-999_BigMac_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-81",
+    "name": "Роял Чизбургер",
+    "category": "Бургеры",
+    "price": 269,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202201_0007-005_QuarterPounderwithCheese_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-82",
+    "name": "Double Роял Чизбургер",
+    "category": "Бургеры",
+    "price": 349,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202201_3426-005_DoubleQuarterPounderwithCheese_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-83",
+    "name": "Роял Чизбургер Делюкс",
+    "category": "Бургеры",
+    "price": 289,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202309_4282_QuarterPounderCheeseDeluxe_Shredded_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-84",
+    "name": "МакДабл",
+    "category": "Бургеры",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0592-999_McDouble_Alt_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-85",
+    "name": "Дэйли Дабл",
+    "category": "Бургеры",
+    "price": 199,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202307_5101-999_DailyDouble_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-86",
+    "name": "Bacon Роял Чизбургер",
+    "category": "Бургеры",
+    "price": 299,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202201_4295-005_BaconQPC_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-87",
+    "name": "Чизбургер",
+    "category": "Бургеры",
+    "price": 119,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0003-999_CheeseburgerAlt_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-88",
+    "name": "Double Чизбургер",
+    "category": "Бургеры",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0004-999_DoubleCheeseburgerv2_Alt_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-89",
+    "name": "Гамбургер Классический",
+    "category": "Бургеры",
+    "price": 99,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0001-999_Hamburger_Alt_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-90",
+    "name": "МакКриспи",
+    "category": "Курица и рыба",
+    "price": 229,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202012_0383_CrispyChickenSandwich_PotatoBun_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-91",
+    "name": "Делюкс МакКриспи",
+    "category": "Курица и рыба",
+    "price": 259,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202012_0370_DeluxeCrispyChicken_PotatoBun_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-92",
+    "name": "Spicy МакКриспи",
+    "category": "Курица и рыба",
+    "price": 239,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202012_0116_SpicyCrispyChicken_PotatoBun_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-93",
+    "name": "Spicy Делюкс МакКриспи",
+    "category": "Курица и рыба",
+    "price": 269,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202104_0100_DeluxeSpicyCrispyChickenSandwich_PotatoBun_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-94",
+    "name": "Филе-О-Фиш",
+    "category": "Курица и рыба",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202503_5926-999_Filet-O-Fish_HalfSlice_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-95",
+    "name": "МакЧикен",
+    "category": "Курица и рыба",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_4314-999_McChicken_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-96",
+    "name": "4 шт. Чикен Макнаггетс",
+    "category": "Наггетсы и стрипсы",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202006_0483_4McNuggets_Stacked_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-97",
+    "name": "МакКриспи Strips",
+    "category": "Наггетсы и стрипсы",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25157_3PieceMcCrispyStrips_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-98",
+    "name": "Снэк-ролл Ранч",
+    "category": "Снэк-роллы",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25254_RanchSnackWrap_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-99",
+    "name": "Острый Снэк-ролл",
+    "category": "Снэк-роллы",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202605_25261_SpicySnackWrap_Protein_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-100",
+    "name": "Картофель Фри Пицца МакШейкер",
+    "category": "Картофель и закуски",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202610_25845_MediumShakerFry_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-101",
+    "name": "Маленький Картофель Фри",
+    "category": "Картофель и закуски",
+    "price": 109,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202408_6050_SmallFrenchFries_Standing_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-102",
+    "name": "Яблочные дольки",
+    "category": "Картофель и закуски",
+    "price": 89,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202002_2794_AppleSlices_NoBag_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-103",
+    "name": "Гамбургер Хэппи Мил",
+    "category": "Хэппи Мил",
+    "price": 249,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202606_6975_HamburgerHappyMeal_AppleSlices_WhiteMilkCarton_Left_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-104",
+    "name": "4 шт. Чикен Макнаггетс Хэппи Мил",
+    "category": "Хэппи Мил",
+    "price": 269,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202606_7002_4McNuggetsHappyMeal_AppleSlices_WhiteMilkCarton_Left_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-105",
+    "name": "6 шт. Макнаггетс Хэппи Мил",
+    "category": "Хэппи Мил",
+    "price": 299,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202606_7780_6McNuggetsHappyMeal_AppleSlices_WhiteMilkCarton_Left_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-106",
+    "name": "МакФлурри Сандей",
+    "category": "Десерты",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202610_25851_RegularMcFlurry_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-107",
+    "name": "МакФлурри Орео",
+    "category": "Десерты",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202002_3832_OREOMcFlurry_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-108",
+    "name": "МакФлурри M&M's",
+    "category": "Десерты",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202505_3830_MandMMcFlurry_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-109",
+    "name": "Ванильный рожок",
+    "category": "Десерты",
+    "price": 89,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202106_0336_LargeVanillaCone_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-110",
+    "name": "Шоколадный коктейль",
+    "category": "Десерты",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_1509_MediumChocolateShake_Glass_A1_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-111",
+    "name": "Ванильный коктейль",
+    "category": "Десерты",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_1598_MediumVanillaShake_Glass_A1_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-112",
+    "name": "Клубничный коктейль",
+    "category": "Десерты",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_1513_MediumStrawberryShake_Glass_A1_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-113",
+    "name": "Сандей с горячим шоколадом",
+    "category": "Десерты",
+    "price": 139,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0337_HotFudgeSundae_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-114",
+    "name": "Сандей с горячей карамелью",
+    "category": "Десерты",
+    "price": 139,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0345_CaramelSundae_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-115",
+    "name": "Яблочный пирожок",
+    "category": "Десерты",
+    "price": 109,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202004_0706_BakedApplePie_Broken_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-116",
+    "name": "Печенье с шоколадной крошкой",
+    "category": "Десерты",
+    "price": 79,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202211_1852_ChocolateChipCookie_Upright_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-117",
+    "name": "Cookie Butter Айс Кофе",
+    "category": "МакКафе",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26052_Medium_CookieButterIcedCoffee_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-118",
+    "name": "МакКафе Айс Кофе",
+    "category": "МакКафе",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1212_MediumIcedCoffee_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-119",
+    "name": "МакКафе Чёрный Айс Кофе",
+    "category": "МакКафе",
+    "price": 139,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2099_IcedBlackCoffee_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-120",
+    "name": "МакКафе Карамельный Айс Кофе",
+    "category": "МакКафе",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1207_MediumIcedCaramelCoffee_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-121",
+    "name": "МакКафе Ванильный Айс Кофе",
+    "category": "МакКафе",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1216_MediumIcedFrenchVanillaCoffee_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-122",
+    "name": "МакКафе Классический кофе",
+    "category": "МакКафе",
+    "price": 119,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_0321_MediumCoffee_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-123",
+    "name": "МакКафе Кофе без кофеина",
+    "category": "МакКафе",
+    "price": 119,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_0321_PremiumRoastDecafCoffee_HL_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-124",
+    "name": "Горячий чай",
+    "category": "МакКафе",
+    "price": 109,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_0573_MediumHotTea_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-125",
+    "name": "МакКафе Горячий шоколад",
+    "category": "МакКафе",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1697_MediumPremiumHotChocolate_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-126",
+    "name": "МакКафе Американо",
+    "category": "МакКафе",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1318_MediumAmericano_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-127",
+    "name": "Фраппе Куки Баттер",
+    "category": "МакКафе",
+    "price": 209,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26043_Medium_CookieButterFrappe_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-128",
+    "name": "МакКафе Карамельный Фраппе",
+    "category": "МакКафе",
+    "price": 199,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2842_MediumCaramelFrappe_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-129",
+    "name": "МакКафе Мокко Фраппе",
+    "category": "МакКафе",
+    "price": 199,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_3491_MediumMochaFrappe_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-130",
+    "name": "МакКафе Капучино",
+    "category": "МакКафе",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2692_MediumCappuccino_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-131",
+    "name": "МакКафе Ванильный Капучино",
+    "category": "МакКафе",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1372_MediumVanillaCappuccino_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-132",
+    "name": "МакКафе Карамельный Капучино",
+    "category": "МакКафе",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1517_MediumCaramelCappuccino_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-133",
+    "name": "МакКафе Мокко Латте",
+    "category": "МакКафе",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2731_MediumMocha_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-134",
+    "name": "МакКафе Айс Мокко Латте",
+    "category": "МакКафе",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_7659_MediumIcedMocha_1564x1564%20(1)-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-135",
+    "name": "Латте Куки Баттер",
+    "category": "МакКафе",
+    "price": 199,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26046_Medium_CookieButterLatte_HL_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-136",
+    "name": "Айс Латте Куки Баттер",
+    "category": "МакКафе",
+    "price": 199,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26052_Medium_CookieButterIcedCoffee_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-137",
+    "name": "МакКафе Латте",
+    "category": "МакКафе",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2698_MediumLatte_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-138",
+    "name": "МакКафе Карамельный Латте",
+    "category": "МакКафе",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1324_MediumCaramelLatte_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-139",
+    "name": "МакКафе Ванильный Латте",
+    "category": "МакКафе",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_1331_MediumFrenchVanillaLatte_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-140",
+    "name": "МакКафе Айс Латте",
+    "category": "МакКафе",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_7606_MediumIcedLatte_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-141",
+    "name": "МакКафе Карамельный Айс Латте",
+    "category": "МакКафе",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_0379_MediumIcedCaramelLatte_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-142",
+    "name": "МакКафе Карамельный Маккиато",
+    "category": "МакКафе",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2804_MediumCaramelMacchiato_HL_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-143",
+    "name": "МакКафе Карамельный Айс Маккиато",
+    "category": "МакКафе",
+    "price": 189,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2743_MediumIcedCaramelMacchiato_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-144",
+    "name": "Энергетик Red Bull Клюква",
+    "category": "МакКафе",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26038_RedBull_FrostedCranberryEnergize_Caffeine_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-145",
+    "name": "Энергетик Red Bull Клюква (без сахара)",
+    "category": "МакКафе",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26039_RedBullZero_FrostedCranberryEnergizer_Caffeine_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-146",
+    "name": "Frosted Cranberry Splash with Спрайт",
+    "category": "МакКафе",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26033_Medium_FrostedCranberrySplash_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-147",
+    "name": "Энергетик Red Bull Драгонберри",
+    "category": "МакКафе",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25351_RedBull_DragonberryEnergizer_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-148",
+    "name": "Энергетик Red Bull Драгонберри (без сахара)",
+    "category": "МакКафе",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25784_RedBullZeroSugar_DragonberryEnergizer_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-149",
+    "name": "Спрайт Berry Blast",
+    "category": "МакКафе",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25346_MediumSpriteBerryBlast_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-150",
+    "name": "Освежающий напиток Клубника-Арбуз",
+    "category": "МакКафе",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25340_MediumStrawberryWatermelonRefresher_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-151",
+    "name": "Dirty Доктор Пеппер",
+    "category": "МакКафе",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25676_MediumDirtyDrPepper_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-152",
+    "name": "Vanilla Swirl with Кока-Кола",
+    "category": "МакКафе",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25828_Medium_VanillaSwirl_Coke_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-153",
+    "name": "Reduced Sugar Vanilla Swirl with Диет Кола",
+    "category": "МакКафе",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25825_Medium_ReducedSugarVanillaSwirl_DietCoke_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-154",
+    "name": "Освежающий напиток Манго-Ананас",
+    "category": "МакКафе",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25343_MediumPoppingTropicRefresher_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-155",
+    "name": "Освежающий напиток Ежевика-Маракуйя",
+    "category": "МакКафе",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25682_MediumBlackberryPassionfruitRefresherLemonade_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-156",
+    "name": "Апельсиновый крем Hi-C",
+    "category": "МакКафе",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25679_MediumOrangeDream_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-157",
+    "name": "Апельсиновый крем Фанта",
+    "category": "МакКафе",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/2026XX_32127_OrangeDreamFanta_r2:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-158",
+    "name": "Энергетик Red Bull Клюква",
+    "category": "Напитки",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26038_RedBull_FrostedCranberryEnergize_Caffeine_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-159",
+    "name": "Энергетик Red Bull Клюква (без сахара)",
+    "category": "Напитки",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26039_RedBullZero_FrostedCranberryEnergizer_Caffeine_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-160",
+    "name": "Frosted Cranberry Splash with Спрайт",
+    "category": "Напитки",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202609_26033_Medium_FrostedCranberrySplash_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-161",
+    "name": "Энергетик Red Bull Драгонберри",
+    "category": "Напитки",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25351_RedBull_DragonberryEnergizer_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-162",
+    "name": "Энергетик Red Bull Драгонберри (без сахара)",
+    "category": "Напитки",
+    "price": 219,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25784_RedBullZeroSugar_DragonberryEnergizer_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-163",
+    "name": "Спрайт Berry Blast",
+    "category": "Напитки",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25346_MediumSpriteBerryBlast_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-164",
+    "name": "Освежающий напиток Клубника-Арбуз",
+    "category": "Напитки",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25340_MediumStrawberryWatermelonRefresher_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-165",
+    "name": "Dirty Доктор Пеппер",
+    "category": "Напитки",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25676_MediumDirtyDrPepper_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-166",
+    "name": "Vanilla Swirl with Кока-Кола",
+    "category": "Напитки",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25828_Medium_VanillaSwirl_Coke_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-167",
+    "name": "Reduced Sugar Vanilla Swirl with Диет Кола",
+    "category": "Напитки",
+    "price": 149,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202607_25825_Medium_ReducedSugarVanillaSwirl_DietCoke_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-168",
+    "name": "Освежающий напиток Манго-Ананас",
+    "category": "Напитки",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25343_MediumPoppingTropicRefresher_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-169",
+    "name": "Освежающий напиток Ежевика-Маракуйя",
+    "category": "Напитки",
+    "price": 169,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25682_MediumBlackberryPassionfruitRefresherLemonade_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-170",
+    "name": "Апельсиновый крем Hi-C",
+    "category": "Напитки",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_25679_MediumOrangeDream_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-171",
+    "name": "Апельсиновый крем Фанта",
+    "category": "Напитки",
+    "price": 159,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/2026XX_32127_OrangeDreamFanta_r2:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-172",
+    "name": "Кока-Кола",
+    "category": "Напитки",
+    "price": 115,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202402_0521_MediumCoke_ContourGlassv1_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-173",
+    "name": "Диет Кола",
+    "category": "Напитки",
+    "price": 115,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202604_0652_MediumDietCoke_ContourGlass_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-174",
+    "name": "Кока-Кола Без Сахара",
+    "category": "Напитки",
+    "price": 115,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202402_2184_MediumCokeZero_ContourGlass_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-175",
+    "name": "Спрайт",
+    "category": "Напитки",
+    "price": 115,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202212_0721_MediumSprite_Glass_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-176",
+    "name": "Напиток Hi-C Апельсин",
+    "category": "Напитки",
+    "price": 115,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202012_0621_MediumHi-COrange_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-177",
+    "name": "Доктор Пеппер",
+    "category": "Напитки",
+    "price": 115,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201905_0421_MediumDrPepper_Glass_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-178",
+    "name": "Замороженный Гавайский пунш",
+    "category": "Напитки",
+    "price": 139,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/Header_MediumFrozenHawaiianPunch_Glassv3_832x472:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-179",
+    "name": "Замороженная Кока-Кола",
+    "category": "Напитки",
+    "price": 139,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202301_7963_MediumFrozenCocaColaClassic_Glass_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-180",
+    "name": "Замороженная Фанта Голубая малина",
+    "category": "Напитки",
+    "price": 139,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202301_7959_MediumFrozenFantaBlueRaspberry_Glass_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-181",
+    "name": "Лимонад",
+    "category": "Напитки",
+    "price": 129,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202511_14878_Medium_SignatureLemonade_1564x1564v2:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-182",
+    "name": "Сладкий чай со льдом",
+    "category": "Напитки",
+    "price": 105,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202105_3429_SweetTea_Glass_A1_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-183",
+    "name": "Холодный чай без сахара",
+    "category": "Напитки",
+    "price": 105,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_9449_UnsweetTea_Glass_A1_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-184",
+    "name": "Вода DASANI",
+    "category": "Напитки",
+    "price": 89,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202402_5474_DasaniBottledWater_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-185",
+    "name": "Молоко 1%",
+    "category": "Напитки",
+    "price": 89,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202606_0066_MilkCarton_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-186",
+    "name": "Шоколадное молоко (пониж. сахар)",
+    "category": "Напитки",
+    "price": 95,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202606_3179_ReducedSugarLowFatChocolateMilk_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-187",
+    "name": "Апельсиновый сок Minute Maid",
+    "category": "Напитки",
+    "price": 129,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/Header_MediumMinuteMaidPremiumOrangeJuice_832x472:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-188",
+    "name": "Яблочный сок Honest Kids",
+    "category": "Напитки",
+    "price": 99,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202008_0322_HonestKidsAppleJuice_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-189",
+    "name": "Смузи Клубника-Банан",
+    "category": "Напитки",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2725_MediumStrawberryBananaSmoothie_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-190",
+    "name": "Смузи Манго-Ананас",
+    "category": "Напитки",
+    "price": 179,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202601_2790_MediumMangoPineappleSmoothie_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-191",
+    "name": "Сырный соус для пиццы",
+    "category": "Соусы",
+    "price": 49,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202610_08765-008_26106_PizzaSauce_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-192",
+    "name": "Сливочный соус Чили",
+    "category": "Соусы",
+    "price": 49,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202504_03248-072__25195_CreamyChiliSauce_1564x1564:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-193",
+    "name": "Соус Барбекю",
+    "category": "Соусы",
+    "price": 39,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202312_00408-144__0900_TangyBBQ_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-194",
+    "name": "Острый соус Буффало",
+    "category": "Соусы",
+    "price": 39,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_07812-045__9089_SpicyBuffalo_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-195",
+    "name": "Соус Ранч",
+    "category": "Соусы",
+    "price": 39,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_02861-036__0922_CreamyRanch_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-196",
+    "name": "Мёд Mustard Sauce",
+    "category": "Соусы",
+    "price": 39,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_08731-024__9088_HoneyMustard_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-197",
+    "name": "Кисло-сладкий соус",
+    "category": "Соусы",
+    "price": 39,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_00409-120__0901_SweetNSour_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-198",
+    "name": "Кетчуп",
+    "category": "Соусы",
+    "price": 19,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_02679-243__0912_Ketchup_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-199",
+    "name": "Майонез",
+    "category": "Соусы",
+    "price": 19,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_11668-000__9008_Mayonnaise_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-200",
+    "name": "Горчица",
+    "category": "Соусы",
+    "price": 19,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202203_00046-048__9004_Mustard_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  },
+  {
+    "id": "item-201",
+    "name": "Мёд",
+    "category": "Соусы",
+    "price": 29,
+    "image": "https://s7d1.scene7.com/is/image/mcdonalds/DC_Ingredient_Condiment_202312_00411-012__0902_Honey_1564x1564-1:nutrition-calculator-tile?fmt=png-alpha"
+  }
+]
