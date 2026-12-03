@@ -252,6 +252,16 @@ async def process_order(order_num: int, items_counts: Dict[str, int]) -> None:
             asyncio.sleep(max(1.0, min(items_counts["sauce"] * 0.3 + 2.0, 15.0))),
         )
 
+        # Этап упаковки (входит в регламент 210 секунд)
+        total_qty = sum(items_counts.values())
+        pack_sec = min(10.0, max(2.0, 2.0 + total_qty * 0.15))
+        async with kitchen_lock:
+            target = next((o for o in orders if o["order_num"] == order_num), None)
+            if target is not None:
+                target["status_text"] = "Упаковка заказа..."
+        await broadcast_kitchen_state()
+        await asyncio.sleep(pack_sec)
+
         async with kitchen_lock:
             # Небольшое пополнение тепловой полки после готовки
             if grill_need > 0:
