@@ -118,7 +118,9 @@ def _estimate_prep_time(items: List[OrderItem], menu_map: dict) -> int:
             total_sec += 4.0 * req_item.qty
         else:
             total_sec += 3.0 * req_item.qty
-    return max(1, min(round(total_sec + 1.0), 210))
+    total_qty = sum(item.qty for item in items)
+    est = max(1, round(total_sec + 1.0))
+    return min(est, 210) if total_qty <= 20 else est
 
 
 def _format_prep_time(sec: int) -> str:
