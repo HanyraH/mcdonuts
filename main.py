@@ -19,12 +19,18 @@ MENU_FILE = BASE_DIR / "menu.json"
 
 app = FastAPI(title="McDonald's FastFood Asyncio")
 
-# Синхронизация кухни: 20 сотрудников и ограниченное оборудование
-kitchen_cooks = asyncio.Semaphore(20)
-grill_sem = asyncio.Semaphore(8)       # 8 плит для бургеров/котлет (до 8 котлет на плите)
-fryer_sem = asyncio.Semaphore(2)       # 2 сотейника для картофеля и наггетсов
-drink_sem = asyncio.Semaphore(4)       # 4 поста для напитков и МакКафе
-dessert_sem = asyncio.Semaphore(2)     # 2 поста для мороженого и десертов
+# Разделение обязанностей среди 20 сотрудников (3 + 4 + 8 + 2 + 3 = 20)
+drink_workers = asyncio.Semaphore(3)    # 3 работника: разлив и упаковка напитков
+fryer_workers = asyncio.Semaphore(4)    # 4 работника: картофель, наггетсы и снеки
+grill_workers = asyncio.Semaphore(8)    # 8 работников: бургеры, сэндвичи и завтраки
+dessert_workers = asyncio.Semaphore(2)  # 2 работника: мороженое и десерты
+pack_workers = asyncio.Semaphore(3)     # 3 работника: финальная сборка и упаковка заказа
+
+# Ограниченное оборудование кухни
+grill_sem = asyncio.Semaphore(8)        # 8 плит (до 8 котлет на плите)
+fryer_sem = asyncio.Semaphore(2)        # 2 сотейника
+drink_sem = asyncio.Semaphore(4)        # 4 поста для напитков и МакКафе
+dessert_sem = asyncio.Semaphore(2)      # 2 поста для десертов
 kitchen_lock = asyncio.Lock()
 
 # Профицит/дефицит готовых продуктов на тепловой полке
@@ -183,89 +189,90 @@ def _release_n(sem: asyncio.Semaphore, n: int):
 async def _run_grill(needed: int) -> None:
     if needed <= 0:
         return
-    # 1 плита вмещает до 8 котлет; крупный заказ занимает не более 4 плит за волну,
-    # чтобы не блокировать всю кухню для обычных заказов
-    remaining = needed
-    while remaining > 0:
-        batch = min(remaining, 32)
-        slots = min(4, max(1, (batch + 7) // 8))
-        await _acquire_n(grill_sem, slots)
-        try:
-            await asyncio.sleep(45 if batch >= 8 else 25)
-        finally:
-            _release_n(grill_sem, slots)
-        remaining -= batch
+    async with grill_workers:
+        remaining = needed
+        while remaining > 0:
+            batch = min(remaining, 32)
+            slots = min(4, max(1, (batch + 7) // 8))
+            await _acquire_n(grill_sem, slots)
+            try:
+                await asyncio.sleep(45 if batch >= 8 else 25)
+            finally:
+                _release_n(grill_sem, slots)
+            remaining -= batch
 
 
 async def _run_fryer(needed: int) -> None:
     if needed <= 0:
         return
-    remaining = needed
-    while remaining > 0:
-        batch = min(remaining, 12)
-        await fryer_sem.acquire()
-        try:
-            await asyncio.sleep(40 if batch >= 4 else 20)
-        finally:
-            fryer_sem.release()
-        remaining -= batch
+    async with fryer_workers:
+        remaining = needed
+        while remaining > 0:
+            batch = min(remaining, 12)
+            await fryer_sem.acquire()
+            try:
+                await asyncio.sleep(40 if batch >= 4 else 20)
+            finally:
+                fryer_sem.release()
+            remaining -= batch
 
 
 async def _run_drinks(needed: int) -> None:
     if needed <= 0:
         return
-    await drink_sem.acquire()
-    try:
-        await asyncio.sleep(min(4 + needed * 1.5, 35))
-    finally:
-        drink_sem.release()
+    async with drink_workers:
+        await drink_sem.acquire()
+        try:
+            await asyncio.sleep(min(4 + needed * 1.5, 35))
+        finally:
+            drink_sem.release()
 
 
 async def _run_desserts(needed: int) -> None:
     if needed <= 0:
         return
-    await dessert_sem.acquire()
-    try:
-        await asyncio.sleep(min(6 + needed * 2.0, 35))
-    finally:
-        dessert_sem.release()
+    async with dessert_workers:
+        await dessert_sem.acquire()
+        try:
+            await asyncio.sleep(min(6 + needed * 2.0, 35))
+        finally:
+            dessert_sem.release()
 
 
 async def process_order(order_num: int, items_counts: Dict[str, int]) -> None:
-    # Ждём свободного сотрудника (до 20 одновременно)
-    async with kitchen_cooks:
-        async with kitchen_lock:
-            target = next((o for o in orders if o["order_num"] == order_num), None)
-            if target is None:
-                return
+    async with kitchen_lock:
+        target = next((o for o in orders if o["order_num"] == order_num), None)
+        if target is None:
+            return
 
-            # Проверяем профицит/дефицит готовых продуктов на полке
-            grill_need = max(0, items_counts["grill"] - ready_stock["grill"])
-            ready_stock["grill"] = max(0, ready_stock["grill"] - items_counts["grill"])
+        # Проверяем профицит/дефицит готовых продуктов на полке
+        grill_need = max(0, items_counts["grill"] - ready_stock["grill"])
+        ready_stock["grill"] = max(0, ready_stock["grill"] - items_counts["grill"])
 
-            fryer_need = max(0, items_counts["fryer"] - ready_stock["fryer"])
-            ready_stock["fryer"] = max(0, ready_stock["fryer"] - items_counts["fryer"])
+        fryer_need = max(0, items_counts["fryer"] - ready_stock["fryer"])
+        ready_stock["fryer"] = max(0, ready_stock["fryer"] - items_counts["fryer"])
 
-            dessert_need = max(0, items_counts["dessert"] - ready_stock["dessert"])
-            ready_stock["dessert"] = max(0, ready_stock["dessert"] - items_counts["dessert"])
+        dessert_need = max(0, items_counts["dessert"] - ready_stock["dessert"])
+        ready_stock["dessert"] = max(0, ready_stock["dessert"] - items_counts["dessert"])
 
-            target["status"] = "cooking"
-            target["status_text"] = f"Готовится ({_format_prep_time(target['prep_time'])})"
+        target["status"] = "cooking"
+        target["status_text"] = f"Готовится ({_format_prep_time(target['prep_time'])})"
 
-        await broadcast_kitchen_state()
+    await broadcast_kitchen_state()
 
-        # Параллельная работа станций кухни
-        await asyncio.gather(
-            _run_grill(grill_need),
-            _run_fryer(fryer_need),
-            _run_drinks(items_counts["drink"]),
-            _run_desserts(dessert_need),
-            asyncio.sleep(max(1.0, min(items_counts["sauce"] * 0.3 + 2.0, 15.0))),
-        )
+    # Параллельная работа специализированных потоков (напитки, фритюр, гриль, десерты)
+    await asyncio.gather(
+        _run_grill(grill_need),
+        _run_fryer(fryer_need),
+        _run_drinks(items_counts["drink"]),
+        _run_desserts(dessert_need),
+        asyncio.sleep(max(1.0, min(items_counts["sauce"] * 0.3 + 2.0, 15.0))),
+    )
 
-        # Этап упаковки (входит в регламент 210 секунд)
-        total_qty = sum(items_counts.values())
-        pack_sec = min(10.0, max(2.0, 2.0 + total_qty * 0.15))
+    # Финальная упаковка заказа (3 выделенных упаковщика)
+    total_qty = sum(items_counts.values())
+    pack_sec = min(10.0, max(2.0, 2.0 + total_qty * 0.15))
+    async with pack_workers:
         async with kitchen_lock:
             target = next((o for o in orders if o["order_num"] == order_num), None)
             if target is not None:
@@ -273,19 +280,18 @@ async def process_order(order_num: int, items_counts: Dict[str, int]) -> None:
         await broadcast_kitchen_state()
         await asyncio.sleep(pack_sec)
 
-        async with kitchen_lock:
-            # Небольшое пополнение тепловой полки после готовки
-            if grill_need > 0:
-                ready_stock["grill"] = min(24, ready_stock["grill"] + 4)
-            if fryer_need > 0:
-                ready_stock["fryer"] = min(16, ready_stock["fryer"] + 2)
+    async with kitchen_lock:
+        if grill_need > 0:
+            ready_stock["grill"] = min(24, ready_stock["grill"] + 4)
+        if fryer_need > 0:
+            ready_stock["fryer"] = min(16, ready_stock["fryer"] + 2)
 
-            target = next((o for o in orders if o["order_num"] == order_num), None)
-            if target is not None:
-                target["status"] = "ready"
-                target["status_text"] = "Готово! Заберите заказ"
+        target = next((o for o in orders if o["order_num"] == order_num), None)
+        if target is not None:
+            target["status"] = "ready"
+            target["status_text"] = "Готово! Заберите заказ"
 
-        await broadcast_kitchen_state()
+    await broadcast_kitchen_state()
 
 
 @app.get("/")
