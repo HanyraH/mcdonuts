@@ -19,9 +19,20 @@ MENU_FILE = BASE_DIR / "menu.json"
 
 app = FastAPI(title="McDonald's FastFood Asyncio")
 
-# Синхронизация кухни (как в tcpserver-v3.py)
-kitchen_cooks = asyncio.Semaphore(30)
+# Синхронизация кухни: 20 сотрудников и ограниченное оборудование
+kitchen_cooks = asyncio.Semaphore(20)
+grill_sem = asyncio.Semaphore(8)       # 8 плит для бургеров/котлет (до 8 котлет на плите)
+fryer_sem = asyncio.Semaphore(2)       # 2 сотейника для картофеля и наггетсов
+drink_sem = asyncio.Semaphore(4)       # 4 поста для напитков и МакКафе
+dessert_sem = asyncio.Semaphore(2)     # 2 поста для мороженого и десертов
 kitchen_lock = asyncio.Lock()
+
+# Профицит/дефицит готовых продуктов на тепловой полке
+ready_stock: Dict[str, int] = {
+    "grill": 16,     # готовые котлеты/бургеры на полке
+    "fryer": 10,     # готовые порции картофеля/наггетсов
+    "dessert": 6,    # готовые заготовки десертов
+}
 
 order_counter = 0
 orders: List[dict] = []
@@ -74,7 +85,7 @@ class AuthRequest(BaseModel):
 
 class OrderItem(BaseModel):
     id: str
-    qty: int = Field(..., ge=1, le=99)
+    qty: int = Field(..., ge=1, le=200)
 
 
 class CreateOrderRequest(BaseModel):
@@ -107,7 +118,7 @@ def _estimate_prep_time(items: List[OrderItem], menu_map: dict) -> int:
             total_sec += 4.0 * req_item.qty
         else:
             total_sec += 3.0 * req_item.qty
-    return max(1, round(total_sec + 1.0))
+    return max(1, min(round(total_sec + 1.0), 210))
 
 
 def _format_prep_time(sec: int) -> str:
@@ -148,38 +159,106 @@ async def broadcast_kitchen_state() -> None:
             ws_clients.remove(ws)
 
 
-async def process_order(order_num: int) -> None:
-    # Ждём свободного повара через asyncio.Semaphore(2)
+async def _acquire_n(sem: asyncio.Semaphore, n: int):
+    for _ in range(n):
+        await sem.acquire()
+
+
+def _release_n(sem: asyncio.Semaphore, n: int):
+    for _ in range(n):
+        sem.release()
+
+
+async def _run_grill(needed: int) -> None:
+    if needed <= 0:
+        return
+    # 1 плита вмещает до 8 котлет; крупный заказ занимает не более 4 плит за волну,
+    # чтобы не блокировать всю кухню для обычных заказов
+    remaining = needed
+    while remaining > 0:
+        batch = min(remaining, 32)
+        slots = min(4, max(1, (batch + 7) // 8))
+        await _acquire_n(grill_sem, slots)
+        try:
+            await asyncio.sleep(45 if batch >= 8 else 25)
+        finally:
+            _release_n(grill_sem, slots)
+        remaining -= batch
+
+
+async def _run_fryer(needed: int) -> None:
+    if needed <= 0:
+        return
+    remaining = needed
+    while remaining > 0:
+        batch = min(remaining, 12)
+        await fryer_sem.acquire()
+        try:
+            await asyncio.sleep(40 if batch >= 4 else 20)
+        finally:
+            fryer_sem.release()
+        remaining -= batch
+
+
+async def _run_drinks(needed: int) -> None:
+    if needed <= 0:
+        return
+    await drink_sem.acquire()
+    try:
+        await asyncio.sleep(min(4 + needed * 1.5, 35))
+    finally:
+        drink_sem.release()
+
+
+async def _run_desserts(needed: int) -> None:
+    if needed <= 0:
+        return
+    await dessert_sem.acquire()
+    try:
+        await asyncio.sleep(min(6 + needed * 2.0, 35))
+    finally:
+        dessert_sem.release()
+
+
+async def process_order(order_num: int, items_counts: Dict[str, int]) -> None:
+    # Ждём свободного сотрудника (до 20 одновременно)
     async with kitchen_cooks:
-        assigned_cook = None
         async with kitchen_lock:
-            for cook_id, current in cook_slots.items():
-                if current is None:
-                    assigned_cook = cook_id
-                    break
             target = next((o for o in orders if o["order_num"] == order_num), None)
             if target is None:
                 return
+
+            # Проверяем профицит/дефицит готовых продуктов на полке
+            grill_need = max(0, items_counts["grill"] - ready_stock["grill"])
+            ready_stock["grill"] = max(0, ready_stock["grill"] - items_counts["grill"])
+
+            fryer_need = max(0, items_counts["fryer"] - ready_stock["fryer"])
+            ready_stock["fryer"] = max(0, ready_stock["fryer"] - items_counts["fryer"])
+
+            dessert_need = max(0, items_counts["dessert"] - ready_stock["dessert"])
+            ready_stock["dessert"] = max(0, ready_stock["dessert"] - items_counts["dessert"])
+
             target["status"] = "cooking"
             target["status_text"] = f"Готовится ({_format_prep_time(target['prep_time'])})"
-            target["cook_id"] = assigned_cook
-            if assigned_cook is not None:
-                cook_slots[assigned_cook] = {
-                    "order_num": target["order_num"],
-                    "user": target["user"],
-                    "summary": target["summary"],
-                }
 
         await broadcast_kitchen_state()
 
-        # Имитация времени приготовления (быстрые заказы, например кола, готовятся быстрее)
-        target_order = next((o for o in orders if o["order_num"] == order_num), None)
-        prep_sec = target_order["prep_time"] if target_order else 3
-        await asyncio.sleep(prep_sec)
+        # Параллельная работа станций кухни
+        await asyncio.gather(
+            _run_grill(grill_need),
+            _run_fryer(fryer_need),
+            _run_drinks(items_counts["drink"]),
+            _run_desserts(dessert_need),
+            asyncio.sleep(max(1.0, min(items_counts["sauce"] * 0.3 + 2.0, 15.0))),
+        )
 
         async with kitchen_lock:
-            if assigned_cook is not None:
-                cook_slots[assigned_cook] = None
+            # Небольшое пополнение тепловой полки после готовки
+            if grill_need > 0:
+                ready_stock["grill"] = min(24, ready_stock["grill"] + 4)
+            if fryer_need > 0:
+                ready_stock["fryer"] = min(16, ready_stock["fryer"] + 2)
+
             target = next((o for o in orders if o["order_num"] == order_num), None)
             if target is not None:
                 target["status"] = "ready"
@@ -259,6 +338,19 @@ async def create_order(body: CreateOrderRequest, authorization: Optional[str] = 
     summary = ", ".join(parts)
 
     prep_time = _estimate_prep_time(body.items, menu_map)
+    items_counts = {"grill": 0, "fryer": 0, "drink": 0, "dessert": 0, "sauce": 0}
+    for req_item in body.items:
+        cat = menu_map[req_item.id].get("category", "")
+        if cat == "Соусы":
+            items_counts["sauce"] += req_item.qty
+        elif cat in ("Напитки", "МакКафе"):
+            items_counts["drink"] += req_item.qty
+        elif cat == "Десерты":
+            items_counts["dessert"] += req_item.qty
+        elif cat in ("Картофель и закуски", "Наггетсы и стрипсы"):
+            items_counts["fryer"] += req_item.qty
+        else:
+            items_counts["grill"] += req_item.qty
 
     # Мьютекс asyncio.Lock() для безопасного инкремента order_counter
     async with kitchen_lock:
@@ -279,7 +371,7 @@ async def create_order(body: CreateOrderRequest, authorization: Optional[str] = 
         orders.append(order_record)
 
     await broadcast_kitchen_state()
-    asyncio.create_task(process_order(my_order_num))
+    asyncio.create_task(process_order(my_order_num, items_counts))
     return {"order": order_record}
 
 

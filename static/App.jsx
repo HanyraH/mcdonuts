@@ -363,13 +363,13 @@ function App() {
                         <input
                           type="number"
                           min="1"
-                          max="99"
+                          max="200"
                           className="qty-input"
                           value={qty}
                           onChange={(e) => {
                             const val = parseInt(e.target.value, 10);
                             if (!isNaN(val)) {
-                              const clamped = Math.max(0, Math.min(99, val));
+                              const clamped = Math.max(0, Math.min(200, val));
                               setCart((prev) => {
                                 if (clamped <= 0) {
                                   const copy = { ...prev };
