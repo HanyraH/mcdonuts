@@ -102,24 +102,33 @@ def get_current_user(authorization: Optional[str] = Header(default=None)) -> str
     return username
 
 
-def _estimate_prep_time(items: List[OrderItem], menu_map: dict) -> int:
-    """Время зависит от типа блюд и количества: соусы — только положить в пакет, бургеры/комбо — готовка + упаковка."""
-    total_sec = 0.0
-    for req_item in items:
-        m = menu_map.get(req_item.id, {})
-        cat = m.get("category", "")
-        if cat == "Соусы":
-            total_sec += 0.3 * req_item.qty
-        elif cat in ("Напитки", "МакКафе"):
-            total_sec += 1.0 * req_item.qty
-        elif cat in ("Картофель и закуски", "Десерты"):
-            total_sec += 1.5 * req_item.qty
-        elif cat in ("Комбо-наборы", "Хэппи Мил", "Популярное", "Выгодно"):
-            total_sec += 4.0 * req_item.qty
-        else:
-            total_sec += 3.0 * req_item.qty
-    total_qty = sum(item.qty for item in items)
-    est = max(1, round(total_sec + 1.0))
+def _estimate_prep_time(items_counts: Dict[str, int]) -> int:
+    """Точный расчёт времени под реальные тайминги станций (с учётом профицита/дефицита и упаковки)."""
+    grill_need = max(0, items_counts["grill"] - ready_stock["grill"])
+    fryer_need = max(0, items_counts["fryer"] - ready_stock["fryer"])
+    dessert_need = max(0, items_counts["dessert"] - ready_stock["dessert"])
+
+    grill_est = 0.0
+    rem = grill_need
+    while rem > 0:
+        batch = min(rem, 32)
+        grill_est += 45.0 if batch >= 8 else 25.0
+        rem -= batch
+
+    fryer_est = 0.0
+    rem = fryer_need
+    while rem > 0:
+        batch = min(rem, 12)
+        fryer_est += 40.0 if batch >= 4 else 20.0
+        rem -= batch
+
+    drink_est = min(4.0 + items_counts["drink"] * 1.5, 35.0) if items_counts["drink"] > 0 else 0.0
+    dessert_est = min(6.0 + dessert_need * 2.0, 35.0) if dessert_need > 0 else 0.0
+    sauce_est = max(1.0, min(items_counts["sauce"] * 0.3 + 2.0, 15.0)) if items_counts["sauce"] > 0 else 0.0
+
+    total_qty = sum(items_counts.values())
+    pack_sec = min(10.0, max(2.0, 2.0 + total_qty * 0.15))
+    est = max(2, round(max(grill_est, fryer_est, drink_est, dessert_est, sauce_est) + pack_sec))
     return min(est, 210) if total_qty <= 20 else est
 
 
@@ -349,7 +358,6 @@ async def create_order(body: CreateOrderRequest, authorization: Optional[str] = 
 
     summary = ", ".join(parts)
 
-    prep_time = _estimate_prep_time(body.items, menu_map)
     items_counts = {"grill": 0, "fryer": 0, "drink": 0, "dessert": 0, "sauce": 0}
     for req_item in body.items:
         cat = menu_map[req_item.id].get("category", "")
@@ -363,6 +371,7 @@ async def create_order(body: CreateOrderRequest, authorization: Optional[str] = 
             items_counts["fryer"] += req_item.qty
         else:
             items_counts["grill"] += req_item.qty
+    prep_time = _estimate_prep_time(items_counts)
 
     # Мьютекс asyncio.Lock() для безопасного инкремента order_counter
     async with kitchen_lock:
